@@ -1,1 +1,1 @@
-Welcome to the SK wiki!
+Seja bem vindo ao Clan SK
